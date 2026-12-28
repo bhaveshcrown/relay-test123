@@ -1,0 +1,15 @@
+{
+  "name": "relay-test123",
+  "private": true,
+  "type": "module",
+  "cloudflare": {
+    "bindings": {
+      "RELAY_CODE": {
+        "description": "Paste the code Relay copied. Choose Deploy, then Visit to open your room."
+      }
+    }
+  },
+  "devDependencies": {
+    "wrangler": "4.177.0"
+  }
+}
